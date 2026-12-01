@@ -1,0 +1,8 @@
+/build/
+/docs-geradas/
+/.idea/
+/.vscode/
+*.exe
+*.o
+*.obj
+*.pdb

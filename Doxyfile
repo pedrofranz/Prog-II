@@ -1,0 +1,11 @@
+PROJECT_NAME           = "Programação II"
+OUTPUT_LANGUAGE        = Brazilian
+OUTPUT_DIRECTORY       = docs-geradas
+INPUT                  = README.md exercicios comum poo
+INPUT_ENCODING         = UTF-8
+FILE_PATTERNS          = *.md *.hpp *.cpp
+RECURSIVE              = YES
+USE_MDFILE_AS_MAINPAGE = README.md
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+QUIET                  = YES
